@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.temurmaxammadaliyev1_boop.twa",
+        "sha256_cert_fingerprints": ["66:B6:44:78:6B:C1:B5:3A:A5:B7:B2:A5:48:CA:BB:E1:DD:C8:A4:CE:56:C8:C2:B6:FC:27:72:26:0B:DA:02:7F"]
+      }
+    }]
